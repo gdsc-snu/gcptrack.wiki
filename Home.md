@@ -1,6 +1,6 @@
 
 gcptrack is an application where enrolled candidates/Students can track their progress and rank on the gcptrack dashboard.Students will be able to see how many labs he/she has done and the skill batches he/she earned.
-![]https://miro.medium.com/max/1400/0*1cib2_IoZEvOgqJR.jpg
+![](https://miro.medium.com/max/1400/0*1cib2_IoZEvOgqJR.jpg)
 
 Why this project.
 * There is no such progress tracker for gcp.
