@@ -2,7 +2,8 @@
 
 ***
 
-## GCPTRACKER is an application where enrolled candidates/Students of 30 days of Google Cloud Program challenge can track their progress and rank on the gcptracker dashboard.Students will be able to see how many labs he/she has done and the skill batches he/she earned.
+## GCPTRACKER 
+It is an application where enrolled candidates/Students of 30 days of Google Cloud Program challenge can track their progress and rank on the dashboard.Students will be able to see how many labs he/she has done and the skill badges he/she earned.
 ![](https://miro.medium.com/max/1400/0*1cib2_IoZEvOgqJR.jpg)
 
 ### Why this project?
