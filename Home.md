@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/62868878/95024123-c125a000-069e-11eb-92a0-66e9446d091e.png)
+![](https://www.graham-walsh.com/wp-content/uploads/2018/06/google-cloud-logo.jpg)
 gcptrack is an application where enrolled candidates/Students can track their progress and rank on the gcptrack dashboard.Students will be able to see how many labs he/she has done and the skill batches he/she earned.
 ![](https://miro.medium.com/max/1400/0*1cib2_IoZEvOgqJR.jpg)
 
