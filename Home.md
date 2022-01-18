@@ -1,5 +1,4 @@
-![](<a href="https://imgur.com/Ji9DXQZ"><img src="https://i.imgur.com/Ji9DXQZ.png" title="source: imgur.com" /></a>)
-
+<a href="https://imgur.com/Ji9DXQZ"><img src="https://i.imgur.com/Ji9DXQZ.png" title="source: imgur.com" /></a>
 ***
 
 ## GCPTRACKER 
